@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+@font-face 
+{
+    font-family:'android' ;
+    src: url('../fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+:root{
+    --cors01:#c5ebd6;
+    --cors02:#83e1ad;
+    --cors03:#3ddc84;
+    --cors04:#1a5c37;
+    --cors05:#063d1e;
+    --font-padrao: "Bebas Neue", sans-serif;
+    --font-destaque: Arial, Verdana, Helvetica, sans-serif;
+    --font-destacar: 'android';
+}
+
+body{
+    background-color: #c5ebd6;
+}
+header{
+    background-image: linear-gradient(to top, var(--cors05), var(--cors03));
+
+}
+main{
+    background-color: white;
+    margin: auto ;
+    min-width: 300px;
+    max-width: 700px;
+    padding: 20px;
+    margin-bottom: 10px;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.59);
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+footer{
+    background-color: rgb(7, 104, 14);
+}
+
+.subtitulo{
+    font-family:var(--font-padrao) ;
+    font-weight: 300;
+    color: white;
+    text-align: center;
+    padding: 5px;
+
+}
+nav{
+    background-color: var(--cors05);
+    box-shadow: 0px 7px 7px rgba(0, 0, 0, 0);
+}
+a{
+    text-decoration: none;
+    color: white;
+    margin: auto;
+    padding: 2px;
+    font-size:  1em;
+    font-weight: 400;
+}
+a:hover{
+    background-color:var(--cors03)
+}
+a::after{
+    content: '\1F517';
+}
+main img{
+    width: 100%;
+
+}
+header h1 {
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 2em;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 30px;
+    text-shadow: 0px 0px 3px rgba(0, 0, 0, 0.095); 
+}
+.pequena
+{
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+main h1{
+    font-family: var(--font-destacar);
+    font-weight: 400;
+    font-size: 1.5em;
+    color: var(--cors05);
+    text-align: left;
+    padding-top: 20px;
+    margin-bottom: 30px;
+    text-shadow: 0px 0px 3px rgba(0, 0, 0, 0.095); 
+    
+}
+main h2{
+    font-family: var(--font-destacar);
+    font-weight: 700;
+    font-size: 1.2em;
+    color: var(--cors05);
+    text-align: left;
+    padding: 5px;
+    margin-bottom: 10px;
+    text-shadow: 0px 0px 3px rgba(0, 0, 0, 0.095);
+    background-image: linear-gradient(to right , var(--cors01) , white); 
+}
+p{
+    text-align: justify;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    text-indent: 30px;
+    line-height: 1.5em;
+}
+main strong {
+    color: var(--cors05);
+}
+main a {
+    color: var(--cors05);
+    background-color: var(--cors01);
+    padding: 5px;
+    text-decoration: none;
+}
+section{
+    background-color: var(--cors02);
+    text-shadow: 0px 0px 3px rgba(0, 0, 0, 0.095);
+
+}
+section h3
+{
+    background-color: var(--cors04);
+    color: white;
+}
+section > ul {
+    list-style-position: inside;
+    columns: 2;
+    padding: 1px;
+
+}   
